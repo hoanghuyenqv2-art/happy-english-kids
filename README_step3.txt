@@ -1,0 +1,1 @@
+V21 step 3: source sentences inherited from step 2, not independently re-extracted. Practice/challenge authored separately. Topic activities are sentence practice variants, not original custom mechanics. Image paths verified, semantic image review pending. Online school configuration unchanged. Question counts vary by available content.
